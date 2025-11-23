@@ -1,0 +1,11 @@
+{
+  "notionToken": "secret_your_notion_integration_token_here",
+  "databaseId": "your-database-id-here",
+  "fields": {
+    "finished": "finished",
+    "name": "Content name",
+    "status": "Status",
+    "date": "date",
+    "contentType": "Content type"
+  }
+}

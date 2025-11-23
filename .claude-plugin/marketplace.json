@@ -1,0 +1,19 @@
+{
+  "name": "claude-planner",
+  "version": "1.0.0",
+  "description": "Daily productivity system with Notion integration - includes morning planning, evening review, weekly and monthly retrospectives",
+  "author": "aquahsu",
+  "license": "MIT",
+  "keywords": [
+    "notion",
+    "productivity",
+    "daily-planner",
+    "daily-review",
+    "retrospective",
+    "task-management"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aquahsu/claude-planner"
+  }
+}
